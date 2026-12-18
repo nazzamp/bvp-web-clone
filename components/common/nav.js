@@ -168,8 +168,7 @@ const TopNav = () => {
   };
 
   const handleClick = () => {
-    // router.push("https://22044.byt.vn/kcb/dang-ky-kham");
-    window.open("https://dangky.benhvienphoiquangninh.vn", "_blank");
+    router.push("/dangky");
     setIsOpenMenu(false);
   };
 
