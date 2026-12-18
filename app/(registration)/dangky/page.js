@@ -22,7 +22,7 @@ const APP_STORES = [
     caption: "Tải ứng dụng trên Playstore",
     qr: "/images/qr-playstore.png",
     qrAlt: "Mã QR tải ứng dụng Hồ sơ sức khoẻ trên Google Play",
-    href: "https://play.google.com/store/apps/details?id=vn.onemedic.phr",
+    href: "https://play.google.com/store/apps/details?id=com.vn.hissoft.ehealvn&pcampaignid=web_share",
   },
   {
     key: "iphone",
@@ -31,7 +31,7 @@ const APP_STORES = [
     caption: "Tải ứng dụng trên AppStore",
     qr: "/images/qr-appstore.png",
     qrAlt: "Mã QR tải ứng dụng Hồ sơ sức khoẻ trên App Store",
-    href: "https://apps.apple.com/vn/app/id6741679106",
+    href: "https://apps.apple.com/vn/app/eheal/id6478948474",
   },
 ];
 
